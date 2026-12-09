@@ -31,6 +31,13 @@ export type WeeklyPlan = {
   days: DayPlan[];
 };
 
+export type GroceryStore = {
+  id: string;
+  name: string;
+  address: string;
+  distanceMiles?: number;
+};
+
 export type ChatRole = "user" | "assistant";
 
 export type ChatMessage = {
@@ -49,4 +56,6 @@ export type ChatSession = {
   messages: ChatMessage[];
   plans: WeeklyPlan[];
   activePlanId?: string;
+  zipCode?: string;
+  nearbyStores?: GroceryStore[];
 };
